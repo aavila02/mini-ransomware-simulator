@@ -1,0 +1,7 @@
+This is a sample text file for testing the ransomware simulator.
+It contains some important information that will be encrypted.
+
+Line 1: Important data
+Line 2: More important data
+Line 3: Confidential information
+

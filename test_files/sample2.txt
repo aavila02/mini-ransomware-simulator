@@ -1,0 +1,8 @@
+Another test file with different content.
+This file will also be encrypted during the simulation.
+
+Document content:
+- Item A
+- Item B
+- Item C
+
